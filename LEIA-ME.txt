@@ -1,0 +1,64 @@
+================================================================================
+    SISTEMA DE AUTOMACAO SAGGESTAO - TRANSBORDO
+    Versão 1.0 - Janeiro 2026
+================================================================================
+
+INICIO RAPIDO:
+--------------
+
+1. Execute o arquivo: Transbordo_SAGGESTAO.exe
+
+2. No menu, escolha a opcao 1 para configurar seu arquivo Excel
+
+3. Escolha a opcao 2 para iniciar a automacao
+
+4. Faca o login quando o navegador abrir
+
+5. Aguarde o processamento!
+
+
+DOCUMENTACAO COMPLETA:
+----------------------
+
+Para instrucoes detalhadas, consulte:
+
+- GUIA_USUARIO.md          (Manual completo do usuario)
+- README_INSTALACAO.md     (Instrucoes tecnicas para desenvolvedores)
+
+
+REQUISITOS:
+-----------
+
+- Windows 10 ou superior
+- Conexao com a internet
+- Acesso ao sistema SAGGESTAO (http://psagapr01/saggestaoagu/)
+- Arquivo Excel com os dados no formato correto
+
+
+FORMATO DO EXCEL:
+-----------------
+
+O arquivo Excel deve conter as seguintes colunas na primeira linha:
+
+Unidade | CodServ | SiglaServ | UnidTrans | Ativar | AreaMeio | GrupoMeio
+
+
+SUPORTE:
+--------
+
+Em caso de duvidas ou problemas, consulte a secao "Solucao de Problemas"
+no arquivo GUIA_USUARIO.md
+
+
+IMPORTANTE:
+-----------
+
+- Sempre faca backup dos seus arquivos antes de processar
+- Teste com poucos registros primeiro
+- Mantenha uma conexao de internet estavel
+- NAO compartilhe suas credenciais de acesso
+
+
+================================================================================
+Desenvolvido para AGU - Automacao SAGGESTAO Transbordo
+================================================================================

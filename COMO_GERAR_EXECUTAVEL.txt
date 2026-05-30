@@ -1,0 +1,97 @@
+================================================================================
+  COMO GERAR O EXECUTAVEL - PASSO A PASSO SIMPLIFICADO
+================================================================================
+
+METODO RAPIDO (RECOMENDADO):
+----------------------------
+
+1. Abra o Prompt de Comando na pasta do projeto
+
+2. Execute:
+   build.bat
+
+3. Pronto! O executavel estara em: dist\Transbordo_SAGGESTAO.exe
+
+
+METODO MANUAL (SE build.bat NAO FUNCIONAR):
+-------------------------------------------
+
+1. Instale o Python 3.9 ou superior
+   https://www.python.org/downloads/
+
+2. Abra o Prompt de Comando na pasta do projeto
+
+3. Instale as dependencias:
+   pip install -r requirements.txt
+
+4. Instale os browsers do Playwright:
+   python -m playwright install chromium
+
+5. Copie a pasta de browsers:
+
+   Execute este comando para encontrar onde esta:
+   python -c "import os; from playwright.driver import compute_driver_executable; print(os.path.dirname(compute_driver_executable()))"
+
+   Copie a pasta encontrada para dentro do projeto com o nome "ms-playwright"
+
+6. Execute o PyInstaller:
+   pyinstaller transbordo_automation.spec --clean
+
+7. O executavel estara em: dist\Transbordo_SAGGESTAO.exe
+
+
+VERIFICACAO:
+------------
+
+Apos gerar o executavel:
+
+1. Va ate a pasta dist
+2. Execute Transbordo_SAGGESTAO.exe
+3. Verifique se o menu aparece corretamente
+4. Teste a opcao 1 com um arquivo Excel pequeno
+5. Teste a opcao 2 para verificar se o navegador abre
+
+
+PROBLEMAS COMUNS:
+-----------------
+
+Erro: "playwright not found"
+Solucao: pip install playwright
+
+Erro: "ms-playwright folder not found"
+Solucao: Copie manualmente a pasta de browsers (veja passo 5 acima)
+
+Erro: "Module not found" ao executar o .exe
+Solucao: Adicione o modulo faltante em transbordo_automation.spec na lista hiddenimports
+
+Executavel nao abre / Antivirus bloqueia
+Solucao: Adicione excecao no antivirus (falso positivo comum com PyInstaller)
+
+
+DISTRIBUICAO:
+-------------
+
+Para distribuir o programa, crie uma pasta com:
+
+- Transbordo_SAGGESTAO.exe  (da pasta dist)
+- GUIA_USUARIO.md
+- LEIA-ME.txt
+- Exemplo_Modelo.xlsx  (arquivo Excel de exemplo)
+
+Compacte tudo em um arquivo ZIP e distribua!
+
+
+TAMANHO ESPERADO:
+-----------------
+
+O executavel final tera aproximadamente 150-300 MB devido ao browser
+Chromium embutido.
+
+
+MAIS INFORMACOES:
+-----------------
+
+Para instrucoes detalhadas, consulte README_INSTALACAO.md
+
+
+================================================================================
